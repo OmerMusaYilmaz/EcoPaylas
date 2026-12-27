@@ -1,0 +1,4 @@
+﻿<Solution>
+  <Project Path="EcoPaylasUI/EcoPaylasUI.csproj" />
+  <Project Path="EcoPaylasSinif/EcoPaylasSinif.csproj" />
+</Solution>

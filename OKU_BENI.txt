@@ -1,0 +1,15 @@
+﻿EcoPaylas - Akilli Gida Israfini Onleme ve Fazla Gida Paylasim Sistemi
+======================================================================
+
+CALISTIRMA ADIMLARI:
+1. ZIP dosyasini bir klasore cikartin.
+2. EcoPaylas klasoru icindeki "EcoPaylas.slnx" (veya "EcoPaylas.sln") dosyasina cift tiklayarak Visual Studio ile acin.
+3. Solution Explorer'da "EcoPaylasUI" projesine sag tiklayip "Set as Startup Project" secin.
+4. F5 tusuna basarak projeyi calistirin.
+
+(Not: Bilgisayarinizda .NET 8.0 yerine .NET 9.0 veya 10.0 kuruluysa, iki projenin Properties -> Target Framework kismindan kurulu surumu secmeniz yeterlidir.)
+
+HAZIR TEST HESAPLARI:
+- Yonetici (Admin)     : admin   / 1234
+- Isletme (Bagisci)    : firin   / 1234
+- Vatandas (Ogrenci)   : ogrenci / 1234
